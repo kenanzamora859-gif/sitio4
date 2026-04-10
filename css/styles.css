@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&family=Oswald:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #07153e;
+    color: #ffffff;
+}
+
+nav {
+    background-color: #000000;
+    padding: 10px 10%;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    position: sticky; 
+    top: 0;           
+    z-index: 100;    
+}
+
+nav .logo {
+    color: #ffffff;
+    font-size: 30px;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+    display: grid;
+    grid-auto-flow: column;
+    gap: 10px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #8b949e;
+    padding: 6px 10px;
+    font-size: 19px;
+    text-transform: uppercase;
+}
+
+ul li a:hover {
+    color: #fff;
+    border-bottom: 2px solid #4a6fa5;
+}
+
+#inicio {
+    height: 90vh;
+    background: url(https://www.annefrank.org/media/filer_public_thumbnails/filer_public/4b/08/4b08919c-6d3d-4fdf-898a-43e14a837ea4/zoom_video_header_still_-_landingspagina_in_het_kort.jpg__1280x1280_q85_subsampling-2.jpg) no-repeat center/cover;
+    display: grid;
+    place-items: center;
+    text-align: center;
+}
+
+.primeros-años {
+    padding: 20px;
+}
+
+.primeros-años h1 {
+    font-size: 2.5rem;
+    color: #ff0000;
+    margin-bottom: 10px;
+}
+
+.primeros-años p {
+    color: #ff0000;
+    font-size: 22px;
+}
+
+#epocas {
+    padding: 50px 10%;
+    background-image: linear-gradient(rgb(2, 4, 48), rgb(0, 1, 9));
+}
+
+#epocas h2 {
+    color: #d1cbcb;
+    margin-bottom: 20px;
+}
+
+.bloques {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.bloque {
+    background-color: #0d1117;
+    border: 1px solid #ffffff;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 4px 4px 0px #000;
+}
+
+.bloque:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px #000;
+}
+
+.bloque .año {
+    font-size: 25px;
+    color: #4e4566;
+    text-align: center;
+}
+
+.bloque h3 {
+    font-size: 23px;
+    margin: 5px 0;
+    color: #c6c6c6;
+}
+
+.bloque p {
+    font-size: 19px;
+}
+
+#galeria {
+    padding: 50px 10%;
+    background-color: #0d1117;
+}
+
+#galeria h2 {
+    color: #112037;
+    margin-bottom: 20px;
+}
+
+.fotos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.foto-item {
+    border: 1px solid #30363d;
+    box-shadow: 3px 3px 0px #000;
+}
+
+.foto-item:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 5px 5px 0px #000;
+}
+
+.foto-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.foto-item p {
+    font-size: 24px;
+    padding: 5px;
+    background-color: #0d1117;
+    text-align: center;
+}
+
+footer {
+    background-color: #0d1117;
+    border-top: 3px solid #4a6fa5;
+    padding: 30px 10%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+footer h4 {
+    color: #ffffff;
+    font-size: 20px;
+}
+
+footer p, footer li {
+    font-size: 10xp;
+}
+
+footer ul {
+    display: grid;
+    gap: 5px;
+}
+
+footer ul li a {
+    color: #8b949e;
+    text-decoration: none;
+}
+
+footer ul li a:hover {
+    color: #fff;
+}
+
+.pie {
+    text-align: center;
+    padding: 10px;
+    font-size: 10px;
+    background-color: #0d1117;
+    border-top: 1px solid #21262d;
+}
